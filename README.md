@@ -31,7 +31,7 @@
 
 | Default Home Assistant theme | Kobra Black |
 | :---: | :---: |
-| <img src="images/compare-default.jpg" width="400" alt="Default theme"> | <img src="images/compare-kobra.jpg" width="400" alt="Kobra Black"> |
+| <img src="images/compare-default.jpg" width="400" alt="Default theme"> | <img src="images/compare-kobra-black.jpg" width="400" alt="Kobra Black"> |
 
 ## Gallery
 
