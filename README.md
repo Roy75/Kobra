@@ -4,6 +4,8 @@ A true black Home Assistant theme with white highlights and an orange accent, ma
 
 [![hacs_badge](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://hacs.xyz/docs/faq/custom_repositories)
 
+![Kobra Black preview](images/preview.png)
+
 ## Colors
 
 | Role | Color |
@@ -56,3 +58,18 @@ views:
   - title: Home
     theme: Kobra Black
 ```
+
+## Issues and ideas
+
+Found a bug or have a suggestion? Open an [issue](https://github.com/Roy75/Kobra/issues).
+
+## Support
+
+Kobra Black is free and will stay free. If you like it, you can support it by:
+
+- Giving this repository a ⭐
+- [Buying me a coffee on Ko-fi](https://ko-fi.com/roy75ha)
+
+## License
+
+This project is licensed under the MIT license, see [LICENSE](LICENSE).
