@@ -10,13 +10,13 @@ A true black Home Assistant theme with white highlights and an orange accent, ma
 
 | Role | Color |
 | --- | --- |
-| Background | `#000000` |
-| Secondary background | `#0D0D0D` |
-| Highlights (active states, sliders, switches) | `#E1E1E1` |
-| Accent (badges) | `#FF9800` |
-| Text | `#BDC1C6` |
-| Secondary text | `#8E9399` |
-| Card border | `#1A1A1A` |
+| Background | <img src="images/colors/000000.png" width="14" height="14"> `#000000` |
+| Secondary background | <img src="images/colors/0d0d0d.png" width="14" height="14"> `#0D0D0D` |
+| Highlights (active states, sliders, switches) | <img src="images/colors/e1e1e1.png" width="14" height="14"> `#E1E1E1` |
+| Accent (badges) | <img src="images/colors/ff9800.png" width="14" height="14"> `#FF9800` |
+| Text | <img src="images/colors/bdc1c6.png" width="14" height="14"> `#BDC1C6` |
+| Secondary text | <img src="images/colors/8e9399.png" width="14" height="14"> `#8E9399` |
+| Card border | <img src="images/colors/1a1a1a.png" width="14" height="14"> `#1A1A1A` |
 
 ## Credits
 
