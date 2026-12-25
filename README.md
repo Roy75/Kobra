@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/logo.png" width="120" alt="Kobra logo">
+  <img src="images/logo.png" width="120" alt="Kobra Smart Home logo">
 </p>
 
 <h1 align="center">Kobra Black</h1>
