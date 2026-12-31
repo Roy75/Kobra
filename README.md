@@ -1,12 +1,5 @@
 <p align="center">
-  <img src="images/logo.png" width="120" alt="Kobra Smart Home logo">
-</p>
-
-<h1 align="center">Kobra Black</h1>
-
-<p align="center">
-  A true black Home Assistant theme with soft white highlights and a warm orange accent.<br>
-  Made for AMOLED and OLED screens: phones, tablets and wall panels.
+  <img src="images/banner.jpg" alt="Kobra Black, a true black theme for Home Assistant">
 </p>
 
 <p align="center">
@@ -15,41 +8,24 @@
   <a href="https://ko-fi.com/roy75ha"><img src="https://img.shields.io/badge/Ko--fi-Support-ff5e5b?logo=ko-fi&logoColor=white" alt="Support on Ko-fi"></a>
 </p>
 
-<p align="center">
-  <img src="images/preview.png" alt="Kobra Black dashboard">
-</p>
+Kobra Black is a true black Home Assistant theme with soft white highlights and a warm orange accent, made for phones, tablets and wall panels with an OLED screen.
 
-## Why Kobra Black?
+- **True black background**: OLED pixels are fully off, so the screen looks deep and saves battery.
+- **Soft dark cards**: rounded cards that stand out from the background without heavy borders or shadows.
+- **Clear switches**: orange is on, dark grey is off.
+- **Works everywhere**: dashboards, pop-ups, the settings pages and Mushroom cards.
 
-- **True black (`#000000`)**: pixels on an OLED screen are fully off, which saves battery and looks deep and sharp.
-- **Calm white highlights**: active lights, sliders and switches use soft white instead of bright colors, so your dashboard stays quiet at night.
-- **Orange accent where it matters**: badges and warnings stand out without turning the whole screen into a light show.
-- **Subtle card borders**: cards stay readable on pure black without heavy shadows.
-- **Works everywhere**: standard Home Assistant cards, the settings pages, and custom cards that follow the theme colors, such as Mushroom.
+## Gallery
+
+| Lights | Climate | House |
+| :---: | :---: | :---: |
+| <img src="images/gallery-lights.jpg" width="270" alt="Lights"> | <img src="images/gallery-climate.jpg" width="270" alt="Climate"> | <img src="images/gallery-house.jpg" width="270" alt="Blinds, music and weather"> |
 
 ## Before and after
 
 | Default Home Assistant theme | Kobra Black |
 | :---: | :---: |
-| <img src="images/compare-default.jpg" width="400" alt="Default theme"> | <img src="images/compare-kobra-black.jpg" width="400" alt="Kobra Black"> |
-
-## Gallery
-
-| Lights | Climate | Covers |
-| :---: | :---: | :---: |
-| <img src="images/card-lights.jpg" width="260" alt="Light tiles"> | <img src="images/card-climate.jpg" width="260" alt="Thermostat and climate tiles"> | <img src="images/card-covers.jpg" width="260" alt="Cover tiles"> |
-
-## Colors
-
-| Role | Color |
-| --- | --- |
-| Background | <img src="images/colors/000000.png" width="14" height="14"> `#000000` |
-| Secondary background | <img src="images/colors/0d0d0d.png" width="14" height="14"> `#0D0D0D` |
-| Highlights (active states, sliders, switches) | <img src="images/colors/e1e1e1.png" width="14" height="14"> `#E1E1E1` |
-| Accent (badges) | <img src="images/colors/ff9800.png" width="14" height="14"> `#FF9800` |
-| Text | <img src="images/colors/bdc1c6.png" width="14" height="14"> `#BDC1C6` |
-| Secondary text | <img src="images/colors/8e9399.png" width="14" height="14"> `#8E9399` |
-| Card border | <img src="images/colors/1a1a1a.png" width="14" height="14"> `#1A1A1A` |
+| <img src="images/compare-default.jpg" width="420" alt="Default theme"> | <img src="images/compare-kobra-black.jpg" width="420" alt="Kobra Black"> |
 
 ## Installation
 
@@ -74,7 +50,7 @@ Restart Home Assistant after adding this.
 ### Manual
 
 1. Copy `themes/kobra_black.yaml` to the `themes` folder in your Home Assistant config folder
-2. Run the `frontend.reload_themes` action from **Developer tools → Actions**
+2. Run the `frontend.reload_themes` action from **Tools → Actions** (named **Developer tools** before 2026.8)
 
 ## Enable the theme
 
@@ -88,9 +64,21 @@ views:
     theme: Kobra Black
 ```
 
+## Colors
+
+| Role | Color |
+| --- | --- |
+| Background | <img src="images/colors/000000.png" width="14" height="14"> `#000000` |
+| Cards | <img src="images/colors/111113.png" width="14" height="14"> `#111113` |
+| Card border | <img src="images/colors/1e1e21.png" width="14" height="14"> `#1E1E21` |
+| Text and highlights | <img src="images/colors/f2f2f4.png" width="14" height="14"> `#F2F2F4` |
+| Secondary text | <img src="images/colors/9c9ca3.png" width="14" height="14"> `#9C9CA3` |
+| Accent | <img src="images/colors/ff9f0a.png" width="14" height="14"> `#FF9F0A` |
+
 ## More from Kobra
 
 - [Kobra Glass](https://github.com/Roy75/kobra-glass): an iOS Weather-style mobile dashboard with frosted glass and animated weather.
+- [Home Assistant automations](https://github.com/Roy75/home-assistant-automations): simple automations with the YAML and short videos (in Dutch).
 
 ## Issues and ideas
 
