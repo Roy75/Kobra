@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://hacs.xyz/docs/faq/custom_repositories"><img src="https://img.shields.io/badge/HACS-Custom-orange.svg" alt="HACS Custom"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/Roy75/Kobra?color=blue" alt="License: MIT"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/Roy75/kobra-black?color=blue" alt="License: MIT"></a>
   <a href="https://ko-fi.com/roy75ha"><img src="https://img.shields.io/badge/Ko--fi-Support-ff5e5b?logo=ko-fi&logoColor=white" alt="Support on Ko-fi"></a>
 </p>
 
@@ -43,7 +43,7 @@ Restart Home Assistant after adding this.
 ### HACS (recommended)
 
 1. Open HACS and go to the menu (three dots) → **Custom repositories**
-2. Add `https://github.com/Roy75/Kobra` and choose **Theme** as the type
+2. Add `https://github.com/Roy75/kobra-black` and choose **Theme** as the type
 3. Search for **Kobra Black** and download it
 4. Run the `frontend.reload_themes` action, or restart Home Assistant
 
@@ -82,7 +82,7 @@ views:
 
 ## Issues and ideas
 
-Found a bug or have a suggestion? Open an [issue](https://github.com/Roy75/Kobra/issues).
+Found a bug or have a suggestion? Open an [issue](https://github.com/Roy75/kobra-black/issues).
 
 ## Support
 
